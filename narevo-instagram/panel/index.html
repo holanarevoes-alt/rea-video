@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>NAREVO Panel</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:20px;background:#f5f5f5}
+h1{color:#222}
+.card{background:#fff;padding:16px;margin:12px 0;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+table{width:100%;border-collapse:collapse}
+th,td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+.badge{padding:2px 8px;border-radius:4px;font-size:12px}
+.ok{background:#d4edda;color:#155724}
+.warn{background:#fff3cd;color:#856404}
+.err{background:#f8d7da;color:#721c24}
+</style>
+</head>
+<body>
+<h1>NAREVO — Panel local</h1>
+<div class="card">
+<h2>Calendario de la semana</h2>
+<table id="cal"><thead><tr><th>Día</th><th>Ángulo</th><th>Gancho</th><th>Palabra clave</th><th>Estado</th></tr></thead><tbody></tbody></table>
+</div>
+<div class="card">
+<h2>Problemas (top)</h2>
+<table id="prob"><thead><tr><th>Frase</th><th>Fuente</th><th>Frecuencia</th><th>Encaje</th></tr></thead><tbody></tbody></table>
+</div>
+<div class="card">
+<h2>Avisos</h2>
+<ul id="alerts"></ul>
+</div>
+<script>
+async function load(){
+  const r=await fetch('/api/data'); const d=await r.json();
+  const cb=document.querySelector('#cal tbody');
+  d.pieces.forEach(p=>{
+    const tr=document.createElement('tr');
+    tr.innerHTML=`<td>${p.dia}</td><td>${p.angulo}</td><td>${p.gancho}</td><td>${p.palabra_clave}</td><td><span class="badge ${p.estado==='validado'?'ok':'warn'}">${p.estado}</span></td>`;
+    cb.appendChild(tr);
+  });
+  const pb=document.querySelector('#prob tbody');
+  d.problems.forEach(p=>{
+    const tr=document.createElement('tr');
+    tr.innerHTML=`<td>${p.frase}</td><td>${p.fuente}</td><td>${p.frecuencia}</td><td>${p.encaje}</td>`;
+    pb.appendChild(tr);
+  });
+  const al=document.getElementById('alerts');
+  d.alerts.forEach(a=>{const li=document.createElement('li');li.textContent=a;al.appendChild(li);});
+}
+load();
+</script>
+</body>
+</html>

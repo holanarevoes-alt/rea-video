@@ -51,11 +51,17 @@ def main():
     rw.add_argument("--dry-run", action="store_true", default=True)
     v = sub.add_parser("validate")
     v.add_argument("text", nargs="+")
+    p = sub.add_parser("panel")
+    p.add_argument("--port", type=int, default=8000)
     args = parser.parse_args()
     if args.cmd == "init-db": cmd_init_db(args)
     elif args.cmd == "seed": cmd_seed(args)
     elif args.cmd == "run-week": cmd_run_week(args)
     elif args.cmd == "validate": cmd_validate(args)
+    elif args.cmd == "panel":
+        sys.path.insert(0, os.path.join(BASE, "panel"))
+        import server
+        server.run(args.port)
     else: parser.print_help()
 
 if __name__ == "__main__":
