@@ -1,0 +1,15 @@
+modo_autonomo: false
+dry_run: true
+idioma: "es-ES"
+nicho: "impermeable reflectante para perros"
+instagram_account: "@_narevo.mascotas"
+timezone: "Europe/Madrid"
+max_reels_per_day: 1
+max_auto_replies_per_hour: 10
+spend_limits_eur:
+  daily: 0.0
+  weekly: 0.0
+provider_priority: []
+publish_windows_test: ["09:00", "13:00", "19:00"]
+min_judge_score: 7.0
+}

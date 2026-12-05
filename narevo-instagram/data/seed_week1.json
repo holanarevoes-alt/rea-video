@@ -1,0 +1,19 @@
+{
+  "problems": [
+    {"frase": "paseo de noche con poca luz", "fuente": "seed", "frecuencia": 5, "encaje": "Si"},
+    {"frase": "perro grande sin talla", "fuente": "seed", "frecuencia": 4, "encaje": "Si"},
+    {"frase": "no saber qué talla pedir", "fuente": "seed", "frecuencia": 4, "encaje": "Si"},
+    {"frase": "lomo mojado y olor a perro mojado", "fuente": "seed", "frecuencia": 3, "encaje": "Parcial"},
+    {"frase": "barro en patas y barriga", "fuente": "seed", "frecuencia": 3, "encaje": "No"},
+    {"frase": "perro que odia la ropa o la lluvia", "fuente": "seed", "frecuencia": 2, "encaje": "Parcial"}
+  ],
+  "content_pieces": [
+    {"dia": 1, "angulo": "Qué cubre y qué no", "gancho": "Antes de comprar un impermeable para tu perro, mira qué cubre y qué no.", "palabra_clave": "LLUVIA"},
+    {"dia": 2, "angulo": "Paseo de noche", "gancho": "¿Se ve tu perro cuando lo sacas de noche?", "palabra_clave": "NOCHE"},
+    {"dia": 3, "angulo": "Perros grandes", "gancho": "¿Tu perro pesa más de 25 kg y nunca encuentras impermeable?", "palabra_clave": "TALLA"},
+    {"dia": 4, "angulo": "Cómo medir", "gancho": "Así se mide a tu perro en 30 segundos.", "palabra_clave": "GUÍA"},
+    {"dia": 5, "angulo": "Problema de la lluvia", "gancho": "Llueve, pero tu perro tiene que salir igual.", "palabra_clave": "LLUVIA"},
+    {"dia": 6, "angulo": "Humor", "gancho": "Mi perro cuando ve la lluvia… y cuando ve el impermeable.", "palabra_clave": "Envíaselo a alguien con perro"},
+    {"dia": 7, "angulo": "Colores", "gancho": "¿Qué color le queda mejor a tu perro?", "palabra_clave": "COLOR"}
+  ]
+}

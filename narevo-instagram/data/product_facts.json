@@ -1,0 +1,41 @@
+{
+  "product": "impermeable reflectante para perros",
+  "brand": "NAREVO",
+  "market": "España",
+  "material": "PU",
+  "design": "tipo capa: protege el lomo de la lluvia y la humedad",
+  "details": {
+    "reflective": "detalles reflectantes que ayudan a que el perro se vea mejor cuando recibe luz",
+    "hood": "capucha con cordón para ajustar la abertura"
+  },
+  "sizes": ["S", "M", "L", "XL", "2XL", "3XL", "4XL", "5XL"],
+  "colors": ["azul", "naranja", "rosa", "amarillo"],
+  "colors_limited": {
+    "verde": ["S", "M", "L"]
+  },
+  "prices_eur": [37.70, 41.40, 44.70],
+  "delivery_days": "6 a 13 días",
+  "return_days": 14,
+  "discount_codes": false,
+  "coverage": {
+    "covers": ["lomo"],
+    "does_not_cover": ["barriga", "patas", "cabeza completa"]
+  },
+  "sizing_rule": "medir pecho, cuello y largo de espalda; si queda entre dos tallas, elegir la más grande",
+  "allowed_claims": [
+    "protege el lomo de la lluvia y la humedad",
+    "ayuda a que el perro se vea mejor cuando recibe luz",
+    "capucha ajustable con cordón",
+    "tallas de la S a la 5XL",
+    "verde solo en S, M y L"
+  ],
+  "forbidden_claims": [
+    "perro seco de pies a cabeza",
+    "cubre las 4 patas",
+    "sin barro",
+    "evita accidentes",
+    "garantiza seguridad",
+    "cubre barriga",
+    "cubre cabeza completa"
+  ]
+}
